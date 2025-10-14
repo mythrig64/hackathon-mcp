@@ -1,4 +1,4 @@
--- Thomson Reuters Vulnerable PHP App - Database Schema
+-- PHP App - Database Schema
 -- Contains tables referenced by vulnerable-php-app.php
 -- For SAST testing purposes only - contains intentional security issues
 
@@ -51,11 +51,11 @@ CREATE TABLE user_sessions (
 
 -- Insert sample vulnerable data for testing
 INSERT INTO users (username, password, name, email, department, role) VALUES
-('admin', 'admin123', 'System Administrator', 'admin@thomsonreuters.com', 'IT Security', 'admin'),
-('jdoe', 'password', 'John Doe', 'john.doe@thomsonreuters.com', 'Finance', 'user'),
-('msmith', '123456', 'Mary Smith', 'mary.smith@thomsonreuters.com', 'Legal', 'user'),
-('testuser', 'test', 'Test User', 'test@thomsonreuters.com', 'QA', 'user'),
-('guest', '', 'Guest User', 'guest@thomsonreuters.com', 'Public', 'guest');
+('admin', 'admin123', 'System Administrator', 'admin@test.com', 'IT Security', 'admin'),
+('jdoe', 'password', 'John Doe', 'john.doe@test.com', 'Finance', 'user'),
+('msmith', '123456', 'Mary Smith', 'mary.smith@test.com', 'Legal', 'user'),
+('testuser', 'test', 'Test User', 'test@test.com', 'QA', 'user'),
+('guest', '', 'Guest User', 'guest@test.com', 'Public', 'guest');
 
 INSERT INTO comments (comment, user_ip, user_agent) VALUES
 ('Great application!', '192.168.1.100', 'Mozilla/5.0 Chrome/91.0'),
