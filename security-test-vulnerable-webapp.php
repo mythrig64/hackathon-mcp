@@ -1,6 +1,6 @@
 <?php
 /**
- * Vulnerable PHP Application for Thomson Reuters AI Security Platform Testing
+ * Vulnerable PHP Application for AI Security Platform Testing
  * Contains intentional security vulnerabilities for SAST remediation testing
  * 
  * ⚠️ WARNING: This file contains INTENTIONAL vulnerabilities - DO NOT use in production!
@@ -345,7 +345,7 @@ $redirect_url = $_GET['redirect'] ?? '';
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thomson Reuters - Employee Portal</title>
+    <title>Company - Employee Portal</title>
     <style>
         /* VULNERABILITY 5: CSS injection possibility via user input */
         body {
@@ -409,7 +409,7 @@ $redirect_url = $_GET['redirect'] ?? '';
 <body>
     <div class="container">
         <div class="header">
-            <h1>Thomson Reuters Employee Portal</h1>
+            <h1>Employee Portal</h1>
             <!-- VULNERABILITY 6: XSS via unescaped user input -->
             <p>Welcome, <?php echo $_SESSION['username'] ?? 'Guest'; ?>!</p>
         </div>
@@ -600,7 +600,7 @@ $redirect_url = $_GET['redirect'] ?? '';
         </div>
 
         <footer style="text-align: center; margin-top: 50px; padding: 20px; border-top: 1px solid #ddd;">
-            <p>&copy; 2025 Thomson Reuters - Vulnerable Application for Security Testing</p>
+            <p>&copy; 2025 - Vulnerable Application for Security Testing</p>
             <p><em>This application contains intentional vulnerabilities for SAST testing purposes.</em></p>
         </footer>
     </div>
